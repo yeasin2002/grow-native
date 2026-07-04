@@ -1,0 +1,10 @@
+pre-commit:
+  parallel: true
+  jobs:
+    - name: biome
+      glob: "src/**/*.{js,ts,jsx,tsx,json}"
+      run: bunx biome check {staged_files}
+
+    - name: typecheck
+      glob: "src/**/*.{ts,tsx}"
+      run: bun check-types
