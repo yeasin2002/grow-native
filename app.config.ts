@@ -9,6 +9,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
   slug: "Grow",
   android: {
     package: "com.yeasin2002.dev.Grow",
+    adaptiveIcon: {
+      foregroundImage: "./src/assets/main-icon.png",
+       backgroundColor: "#FFFFFF"
+    }
   },
 
   splash: {
