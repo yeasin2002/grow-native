@@ -158,10 +158,12 @@ const OVERWRITE_DEFAULT_STYLE = (placeholder: string) => `
       ul[data-type="taskList"] input[type="checkbox"] {
         width: 18px;
         height: 18px;
-        accent-color: #000000;
+        
         cursor: pointer;
       }
       ul[data-type="taskList"] div {
         flex: 1;
       }
     `;
+
+	// 161 accent-color: #000000;
